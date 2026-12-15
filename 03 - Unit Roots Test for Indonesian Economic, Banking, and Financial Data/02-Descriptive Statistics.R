@@ -213,7 +213,7 @@ descriptive_finmarkets <- cleansed_finmarkets %>%
         "**Note:**<br>1. P25 and P75 denote 25th and 75th Percentile of data, respectively",
         "2. Exchange Rate and Stock Markets Variables are transformed into Natural Logarithm 
         form based on Authors' Computation",
-        "3. Government Bonds Yield variables are denote as percentages point",
+        "3. Government Bonds Yield variables are denoted as percentages point",
         sep = "<br>"
       )
     )
