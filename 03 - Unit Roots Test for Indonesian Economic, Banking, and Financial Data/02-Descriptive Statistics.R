@@ -1,5 +1,5 @@
 ## DESCRIPTIVE STATISTICS USING R PROGRAMMING LANGUAGE
-# This code file presents and demonstrate how to create descriptive statistics tables
+# This code file presents and demonstrates how to create descriptive statistics tables
 # Using corresponding R packages, such as gt in order to examine
 # Statistical features of all variables within this project
 
@@ -221,3 +221,213 @@ descriptive_finmarkets <- cleansed_finmarkets %>%
 
 # View Descriptive Statistics Table for Indonesian Financial Markets Variales
 descriptive_finmarkets
+
+# Macroeconomic Variables
+descriptive_macroeconomic <- cleansed_macroeconomic %>%
+  select(
+    "INF":"lnIMPR"
+  ) %>%
+  summarise(
+    across(
+      everything(),
+      list(
+        Mean   = ~mean(.x, na.rm = TRUE),
+        SD     = ~sd(.x, na.rm = TRUE),
+        P25    = ~quantile(.x, 0.25, na.rm = TRUE),
+        Median = ~median(.x, na.rm = TRUE),
+        P75    = ~quantile(.x, 0.75, na.rm = TRUE),
+        Min    = ~min(.x, na.rm = TRUE),
+        Max    = ~max(.x, na.rm = TRUE)
+      )
+    )
+  ) %>%
+  pivot_longer(
+    everything(),
+    names_to = c("Variables", ".value"),
+    names_sep = "_"
+  ) %>%
+  mutate(
+    Variables = case_match(
+      Variables,
+      "INF"    ~ "Inflation Rate",
+      "lnIPI"  ~ "Industrial Production Index (IPI)",
+      "lnCPI"  ~ "Consumer Price Index (CPI)",
+      "lnCCI"  ~ "Consumer Confidence Index (CCI)",
+      "lnRSI"  ~ "Retail Sales Index (RSI)",
+      "lnEXPR" ~ "Export Value",
+      "lnIMPR" ~ "Import Value",
+      .default = Variables
+    )
+  ) %>%
+  gt() %>%
+  opt_table_font(
+    font = list(
+      "Times New Roman", "Arial"
+    )
+  ) %>%
+  tab_header(
+    title    = md("**Descriptive Statistics for Indonesian Macroeconomic Variables**"),
+    subtitle = md("Over the Period of January 2009 until June 2026")
+  ) %>%
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_column_labels(everything())
+  ) %>%
+  fmt_number(
+    columns = c(Mean, SD, P25, Median, P75, Min, Max),
+    decimals = 3
+  ) %>%
+  tab_source_note(
+    source_note = md(
+      paste(
+        "**Data Source:** OECD Data Portal, IMF, Bank Indonesia, Statistics of Indonesia, 
+        theglobaleconomy.com",
+        "**Note:**<br>1. P25 and P75 denote 25th and 75th Percentile of data, respectively",
+        "2. Inflation Rate is presented as year-over-year (yoy) growth, whereas the remaining variables
+        are in natural logarithm form based on Authors' Computation",
+        sep = "<br>"
+      )
+    )
+  )
+
+# View Descriptive Statistics Table for Indonesian Macroeconomic Variables
+descriptive_macroeconomic
+
+# Monetary Variables
+descriptive_monetary <- cleansed_monetary %>%
+  select(
+    "lnM0":"lnSMNOPR"
+  ) %>%
+  summarise(
+    across(
+      everything(),
+      list(
+        Mean   = ~mean(.x, na.rm = TRUE),
+        SD     = ~sd(.x, na.rm = TRUE),
+        P25    = ~quantile(.x, 0.25, na.rm = TRUE),
+        Median = ~median(.x, na.rm = TRUE),
+        P75    = ~quantile(.x, 0.75, na.rm = TRUE),
+        Min    = ~min(.x, na.rm = TRUE),
+        Max    = ~max(.x, na.rm = TRUE)
+      )
+    )
+  ) %>%
+  pivot_longer(
+    everything(),
+    names_to = c("Variables", ".value"),
+    names_sep = "_"
+  ) %>%
+  mutate(
+    Variables = case_match(
+      Variables,
+      "lnM0"     ~ "Base Money (M0) Monetary Aggregates",
+      "lnM1"     ~ "Narrow Money (M1) Monetary Aggregates",
+      "lnM2"     ~ "Broad Money (M2) Monetary Aggregates",
+      "lnCMNOPR" ~ "Total Conventional Monetary Operations",
+      "lnSMNOPR" ~ "Total Sharia Monetary Operations",
+      .default = Variables
+    )
+  ) %>%
+  gt() %>%
+  opt_table_font(
+    font = list(
+      "Times New Roman", "Arial"
+    )
+  ) %>%
+  tab_header(
+    title    = md("**Descriptive Statistics for Indonesian Monetary Variables**"),
+    subtitle = md("Over the Period of January 2010 until June 2026")
+  ) %>%
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_column_labels(everything())
+  ) %>%
+  fmt_number(
+    columns = c(Mean, SD, P25, Median, P75, Min, Max),
+    decimals = 3
+  ) %>%
+  tab_source_note(
+    source_note = md(
+      paste(
+        "**Data Source:** Bank Indonesia",
+        "**Note:**<br>1. P25 and P75 denote 25th and 75th Percentile of data, respectively",
+        "2. All variables are presented as Natural Logarithm form based on Authors' Computation",
+        sep = "<br>"
+      )
+    )
+  )
+
+# View Descriptive Statistics Table for Indonesian Monetary Variables
+descriptive_monetary
+
+# Payment System Variables
+descriptive_paymentsys <- cleansed_paymentsys %>%
+  select(
+    "lnNDEBIT":"lnVBIRTGS"
+  ) %>%
+  summarise(
+    across(
+      everything(),
+      list(
+        Mean   = ~mean(.x, na.rm = TRUE),
+        SD     = ~sd(.x, na.rm = TRUE),
+        P25    = ~quantile(.x, 0.25, na.rm = TRUE),
+        Median = ~median(.x, na.rm = TRUE),
+        P75    = ~quantile(.x, 0.75, na.rm = TRUE),
+        Min    = ~min(.x, na.rm = TRUE),
+        Max    = ~max(.x, na.rm = TRUE)
+      )
+    )
+  ) %>%
+  pivot_longer(
+    everything(),
+    names_to  = c("Variables", ".value"),
+    names_sep = "_"
+  ) %>%
+  mutate(
+    Variables = case_match(
+      Variables,
+      "lnNDEBIT"   ~ "Debit Cards Transactions Value",
+      "lnNCREDIT"  ~ "Credit Cards Transactions Value",
+      "lnNEMONEY"  ~ "Electronic Money Transactions Value",
+      "lnNSKNBI"   ~ "SKNBI System Transactions Value",
+      "lnNBIRTGS"  ~ "BI-RTGS System Trasactions Value",
+      "lnVDEBIT"   ~ "Debit Cards Transactions Volume",
+      "lnVCREDIT"  ~ "Credit Cards Transactions Volume",
+      "lnVEMONEY"  ~ "Electronic Money Transactions Volume",
+      "lnVSKNBI"   ~ "SKNBI System Transactions Volume",
+      "lnVBIRTGS"  ~ "BI-RTGS System Transactions Volume",
+      .default = Variables
+    )
+  ) %>% 
+  gt() %>%
+  opt_table_font(
+    font = list(
+      "Times New Roman", "Arial"
+    )
+  ) %>%
+  tab_header(
+    title    = md("**Descriptive Statistics for Indonesian Payment Systems Variables**"),
+    subtitle = md("Over the Period of January 2009 until June 2026")
+  ) %>%
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_column_labels(everything())
+  ) %>%
+  fmt_number(
+    columns = c(Mean, SD, P25, Median, P75, Min, Max),
+    decimals = 3
+  ) %>%
+  tab_source_note(
+    source_note = md(
+      paste(
+        "**Data Source:** Bank Indonesia",
+        "**Note:**<br>1. P25 and P75 denote 25th and 75th Percentile of data, respectively",
+        "2. All variables are presented in Natural Logarithm form based on Authors' Computation",
+        sep = "<br>"
+      )
+    )
+  )
+
+# View Descriptive Statistics Table for Indonesian Payment Systems Variables
+descriptive_paymentsys
