@@ -1,10 +1,10 @@
 ## Augmented Dickey-Fuller (ADF) and Phillips-Perron (PP) Unit Root Tests for Indonesian Banking Data
 # This R code file presents how to estimate ADF and PP Unit Root Test Routine by implementing R programming language
 # It exploits Time Series data of Indonesian Banking variables, covering January 2009 until June 2026 and
-# urca packages that is designated to perform time series analysis routine, including Unit Roots test
+# urca package that is designated to perform time series analysis routine, including Unit Roots test
 
 # Disclaimer:
-# To optimize the number of rows, authors will only perform unit roo tests at the maximum of 5 variables
+# To optimize the number of rows, authors will only perform unit root tests at maximum of 5/6 variables
 # Thus providing the essence of executing unit root test by using R Programming Language
 
 ## Load all packages
@@ -13,7 +13,6 @@ library(dplyr)
 library(urca)
 library(tidyr)
 library(zoo)
-library(gt)
 
 ## Perform data importing process
 id_banking <- read_excel(
@@ -58,7 +57,7 @@ id_banking_1stdiff <- id_banking %>%
 ## View 1st difference dataframe
 id_banking_1stdiff
 
-## Begin Unit Root Tests with both ADF and PP Approaches with Level Dataframe
+## Begin Unit Root Tests with both ADF and PP Estimations
 # Level test for Return on Assets (ROA)
 adf_lvl_roa <- ur.df(
   y = id_banking$ROA,
