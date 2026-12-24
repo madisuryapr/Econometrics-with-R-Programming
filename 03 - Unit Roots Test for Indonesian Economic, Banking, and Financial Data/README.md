@@ -11,7 +11,11 @@ Detecting Unit Root Properties (URP) within Time Series data becomes one of esse
 Furthermore, there are several benefits which can be generated from testing URP, namely (i) underpins the construction of predictive model of an economic variable and reviews the predictability performance (Devpura, Narayan, & Sharma, 2019; Sharma, 2019); (ii) determines the presence of long-run relationships among variables (Sharma & Syarifuddin, 2019); and (iii) offers rigor confirmation for modelling theoretical-based econometric estimation, such as Structural Vector Autoregression (SVAR) method (Prabheesh & Rahman, 2019; Prabheesh, Anglingkusumo, & Juhro, 2021; Jena _et al._, 2023). Therefore, it is essential to take URP assessment into consideration before estimating econometric models. This repository takes an endeavor to test the stationarity of economic and financial time-series dataset within Indonesian perspective. There are two well-known estimations that will be used, namely Augmented Dickey and Filler (ADF, 1979, 1984) and Phillips and Perron (PP, 1988) Unit Root Tests. 
 
 ### Model Representation
-
+Augmented Dickey-Fuller (hereafter ADF) was coined by David A. Dickey and Wayne A. Fuller back in 1979 and it continues to be implemented by applied researchers in the fields of Economic and Finance until present day. In 1984, Said and Dickey (1984) argued that methods for detecting unit roots in autoregressive and autoregressive integrated moving average time series have been proposed. They developed a test for unit roots based on autoregression approximation approach. There are two types of ADF Unit Root test models employed within this repository, namely model with intercept only and model with both intercept and trend. The mathematical representation of those models are written as follows.  
+1. Model with intercept only
+```math
+\Delta Z_t = \alpha_0 + \theta Z_{t-1} + \epsilon_t
+```
 
 ### Data
 In this repository, I employ several Indonesian economic and financial variables, containing more than 30 variables and are divided into 5 important categories, namely Banking, Financial Markets, Macroeconomic Environment, Monetary, and Payment Systems. Time-series data with monthly frequency are used to test URP of all variables, covering January 2009 up to June 2026 (due to the availability of data, Monetary variables started in January 2010). Further details regarding variables employed and their corresponding definition are available in 06-Appendix file.
