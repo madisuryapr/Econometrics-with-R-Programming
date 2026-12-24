@@ -17,7 +17,7 @@ I recommend readers referring to bibliography for further details regarding the 
 ### Bibliography
 - Dickey, D. A., & Fuller, W. A. (1979). Distribution of the Estimators for Autoregressive Time Series with a Unit Root. _Journal of the American Statistical Association_, 74(366a), 427-431.
 - Devpura, N., & Narayan, P. K., & Sharma, S. S. (2019). Structural Instability and Predictability. _Journal of International Financial Markets, Institutions, and Money_, 63, 101145.
-- Enders, W. (2015). _Applied Econometric Time Series (4^th Edition)_. Danvers: John Wiley & Sons,Inc.
+- Enders, W. (2015). _Applied Econometric Time Series (4th Edition)_. Danvers: John Wiley & Sons,Inc.
 - Jena, P. K., Sharma, R., Dehury, T., and Nayak, S. (2023). Impact of Monetary Policy Transmission on the Demographic in India: A Structural VAR Approach. _Asian Economic Letters_, 4(3), 1-5.
 - Phillips, P. C. B., & Perron, P. (1988). Testing for a Unit Root in Time Series Regression. _Biometrika_, 75(2), 335-346.
 - Prabheesh, K. P., & Rahman, R.E. (2019). Monetary Policy Transmission and Credit Cards: Evidence from Indonesia. _Bulletin of Monetary Economics and Banking_, 22(2), 137-162.
