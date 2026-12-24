@@ -1,9 +1,12 @@
 ## Linear Regression Model with R Programming
 
+
+### Overview
 This folder demonstrate how to estimate linear regression model with R programming language. It analyzes the impact of independent variables on target (dependent)
 variable. Furthermore, in this folder, I also demonstrate how to perform Gauss-Markov tests, including autocorrelation, normality, and heteroskedasticity
 to ascertain whether the model achieve Best Linear Unbiased Estimator (BLUE) assumption. Quarterly data, covering 2020-Q1 to 2026-Q2 are employed within this repository, thus exploiting 26 observations.  
 
+### Model Representation
 I performed linear regression to test Cash-in-Advance model for Indonesia's Demand for Money Function based on Narayan (2007) and Narayan, Narayan, and Mishra (2009)
 prior literature. The formal equations for estimated model can be written as follows:  
 
@@ -24,7 +27,7 @@ Based on underlying theoretical foundation of Demand for Money model, there are 
 - Both Domestic and Foreign Interest rates are assumed negatively affect demand for money, since higher interest rate would generate larger opportunity costs for consumers keeping banknotes. Thus $\beta_2 < 0$ and $\beta_4 < 0$; and
 - Real Exchange Rate is considered promoting negative elasticity towards demand for money, since depreciation of exchange rate makes it less interesting to hold domestic currency. Consumers would therefore prefer holding foreign currency. In accordance with this opinion, thereby $\beta_3 < 0$.
 
-Bibliography:
+### Bibliography
 - Mishkin, F. S. (2019). *The economics of money, banking, and financial markets (12th Edition)*. Harlow, United Kingdom: Pearson Education Ltd.
 - Narayan, P. K. (2007). Is money targeting an option for Bank Indonesia? *Journal of Asian Economics*, 18, 726-738. [Click here for details](http://dx.doi.org/10.1016/j.asieco.2007.06.002)
 - Narayan, P. K., Narayan, S., & Mishra, V. (2009). Estimating money demand functions for South Asian countries. *Empirical Economics*, 36, 685-696. [Click here for details](http://dx.doi.org/10.1007/s00181-008-0219-9)
