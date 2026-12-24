@@ -14,7 +14,12 @@ Furthermore, there are several benefits which can be generated from testing URP,
 Augmented Dickey-Fuller (hereafter ADF) was coined by David A. Dickey and Wayne A. Fuller back in 1979 and it continues to be implemented by applied researchers in the fields of Economic and Finance until present day. In 1984, Said and Dickey (1984) argued that methods for detecting unit roots in autoregressive and autoregressive integrated moving average time series have been proposed. They developed a test for unit roots based on autoregression approximation approach. There are two types of ADF Unit Root test models employed within this repository, namely model with intercept only and model with both intercept and trend. The mathematical representation of those models are written as follows.  
 1. Model with intercept only
 ```math
-\Delta Z_t = \alpha_0 + \theta Z_{t-1} + \epsilon_t
+\Delta Z_t = \alpha_0 + \theta_0 Z_{t-1} + \sum_{i = 1}^{p}\theta_i \Delta Z_{t-k} + \varepsilon_t
+```  
+
+2. Model with both intercept and trend
+```math
+\Delta Z_t = \alpha_0 + \theta_0 Z_{t-1} + \alpha_1 t + \sum_{i = 1}^{p}\theta_i \Delta Z_{t-k} + \varepsilon_t
 ```
 
 ### Data
