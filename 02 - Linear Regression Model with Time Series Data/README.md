@@ -3,14 +3,12 @@
 > **Disclaimer:**
 > All estimation results and coding within this repository are not intended to be used as formal reference for research. This repository is created only for demonstration purpose of Linear regression estimation with Time series data, using R programming language. I recommend readers referring to bibliography for further details regarding the models used as an example.
 
-This repository main objective is to examine how to perform linear regression model using Time Series Dataset. I employ Indonesia's macroeconomic variables, 
-covering inflation,interest rate, nominal exchange rate, output gap, and others. The empirical implementation of estimation is based on 
-New Keynesian Phillips Curve (NKPC) function, following Horstein (2008) paper entitled "Introduction to the New Keynesian Phillips Curve". This theorem stems
-from Phillips Curve theory in which examines inverse relationship between inflation and unemployment rate, Postulated by A.W. Phillips in The United Kingdom.  
+### Overview
+This repository main objective is to examine how to perform linear regression model using Time Series Dataset. I employ Indonesia's macroeconomic variables, covering inflation,interest rate, nominal exchange rate, output gap, and others. The empirical implementation of estimation is based on 
+New Keynesian Phillips Curve (NKPC) function, following Horstein (2008) paper entitled "Introduction to the New Keynesian Phillips Curve". This theorem stems from Phillips Curve theory in which examines inverse relationship between inflation and unemployment rate, Postulated by A.W. Phillips in The United Kingdom.  
 
-After stagflation occurred within The US Economy during 1970s where both inflation and unemployment rate are in high position, many economists questioned this model 
-and took various endeavors to developing it further, such as NKPC function. The model postulates that inflation is the function of marginal costs and forward-looking
-of inflation expectation. Hence, the model representation can be expressed as follows:  
+### Model Representation
+After stagflation occurred within The US Economy during 1970s where both inflation and unemployment rate are in high position, many economists questioned this model and took various endeavors to developing it further, such as NKPC function. The model postulates that inflation is the function of marginal costs and forward-looking of inflation expectation. Hence, the model representation can be expressed as follows:  
 
 ```math
 \pi_t = \gamma_f \mathbb{E}_t[\pi_{t+1}] + \lambda mc_t + u_t
@@ -38,6 +36,7 @@ In addition, prior studies incorporate international variables, including import
 ```
 This project's model considers that Indonesia's inflation is influenced by two-quarter of backward-looking inflation inertia and forward-looking inflation expectation, monetary policy interest rate, output gap, alongside a set of variables within which reflect external factors, namely oil prices and exchange. We use quarterly data, covering 2000-Q1 until 2026-Q2 period of time. Moreover, due to leads and lags effect, this project will only utilize 2000-Q3 until 2025-Q4 as the final data range for estimation. It does not incorporate import price index due to the unavailability of data that includes all period of time.  
 
+### Data and Estimation
 The estimation will be executed by comparing both full sample estimation (2000 Q3 until 2025 Q4) and pre-pandemic (2000 Q3 - 2019 Q4) to assess whether any difference exists between two different sets of data that reflects before and after COVID-19 Pandemic Eruption. Additionally, I also perform Hybrid NKPC estimation using extensive monthly data, covering 2007 M06 until 2026 M03 period of time, in which two distinctions exist:
   - Industrial Production Index (IPI) is used as proxy for Economic Output; and
   - Estimations are distributed into three samples, namely full sample (2007 M04 - 2026 M03), Pre-Pandemic sample (2007 M04 - 2020 M02), and During-Post Pandemic      sample (2020 M03 - 2026 M03)
@@ -48,7 +47,7 @@ Using monthly data that I aforementioned, therefore, the expansion of Hybrid NKP
 ```
 where this equation reflects the impact of backward- and forward-looking inflations in which encapsulates three months period of time (equivalent to one quarter), and $Y_t^{*}$ is replaced by Industrial Production Index (IPI) gap as output gap proxy.
 
-Bibliography:
+### Bibliography
 - Gali, J., & Gertler, M. (1999). Inflation dynamics: A structural econometric analysis. _Journal of Monetary Economics_, 44(2), 195-222.
 - Horstein, A. (2008). Introduction to the New Keynesian Phillips Curve. _Economic Quarterly_, 94(4), 301-309.
 - Narayan, P. K., Narayan, S., Rahman, R. E., & Setiawan, I. (2019). Bitcoin price growth and Indonesia's monetary system. _Emerging Markets Review_, 38(2019), 364-376.
