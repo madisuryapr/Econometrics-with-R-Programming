@@ -14,7 +14,7 @@ Furthermore, there are several benefits which can be generated from testing URP,
 
 
 ### Data
-In this repository, I employ several Indonesian economic and financial variables, dividing into 5 important categories, namely Banking, Financial Markets, Macroeconomic Environment, Monetary, and Payment Systems. Time-series data with monthly frequency are used to test URP of all variables, covering January 2009 up to June 2026 (due to the availability of data, Monetary variables started in January 2010). Further details regarding variables employed and their corresponding definition are available in 06-Appendix file.
+In this repository, I employ several Indonesian economic and financial variables, containing more than 30 variables and are divided into 5 important categories, namely Banking, Financial Markets, Macroeconomic Environment, Monetary, and Payment Systems. Time-series data with monthly frequency are used to test URP of all variables, covering January 2009 up to June 2026 (due to the availability of data, Monetary variables started in January 2010). Further details regarding variables employed and their corresponding definition are available in 06-Appendix file.
 
 ### Bibliography
 - Dickey, D. A., & Fuller, W. A. (1979). Distribution of the Estimators for Autoregressive Time Series with a Unit Root. _Journal of the American Statistical Association_, 74(366a), 427-431.
