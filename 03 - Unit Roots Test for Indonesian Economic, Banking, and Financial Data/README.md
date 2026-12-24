@@ -1,4 +1,4 @@
-## Unit Roots Test with Augmented Dickey-Fuller (ADF) and Phillips-Perron (PP) Estimations  
+## Unit Root Test with Augmented Dickey-Fuller (ADF) and Phillips-Perron (PP) Estimations  
 
 > **Disclaimer:**
 > All estimation results and coding within this repository are not intended to be used as formal reference for research. 
@@ -6,13 +6,15 @@ This repository is created only for demonstration purpose of Linear regression e
 I recommend readers referring to bibliography for further details regarding the models used as an example.
 
 ### Overview
+Detecting Unit Root Properties (URP) within Time Series data becomes one of essential aspects that should be performed within Time Series Analysis, particularly in the fields of Economics & Finance. This routine attempts to determine whether economic & financial variables possess such stationary or non-stationary feature. The concept of Stationarity suggests that time-series data mean, variance, and co-variance move constantly over time and do not deviate further, whereas non-stationarity implies on the contrary, thus implying potential long-term effect. So, what does the importance of URP? According to Sharma, Tobing, and Azwar (2018), URP supports policymakers in interpreting intuition behind the data before formulating optimal policy recommendation to influence economic and financial landscapes, as well as modelling econometric estimations based on certain economic theory, like Purchasing Power Parity (PPP) hypothesis for instance.  
 
+Furthermore, there are several benefits which can be generated from testing URP, namely (i) underpins the construction of predictive model of an economic variable and reviews the predictability performance (Devpura, Narayan, & Sharma, 2019; Sharma, 2019); (ii) determines the presence of long-run relationships among variables (Sharma & Syarifuddin, 2019); and (iii) offers rigor confirmation for modelling theoretical-based econometric estimation, such as Structural Vector Autoregression (SVAR) method (Prabheesh & Rahman, 2019; Prabheesh, Anglingkusumo, & Juhro, 2021; Jena _et al._, 2023). Therefore, it is essential to take URP assessment into consideration before estimating econometric models. This repository takes an endeavor to test the stationarity of economic and financial time-series dataset within Indonesian perspective. There are two well-known estimations that will be used, namely Augmented Dickey and Filler (ADF, 1979, 1984) and Phillips and Perron (PP, 1988) Unit Root Tests. 
 
 ### Model Representation
 
 
 ### Data
-
+In this repository, I employ several Indonesian economic and financial variables, dividing into 5 important categories, namely Banking, Financial Markets, Macroeconomic Environment, Monetary, and Payment Systems. Time-series data with monthly frequency are used to test URP of all variables, covering January 2009 up to June 2026 (due to the availability of data, Monetary variables started in January 2010). Further details regarding variables employed and their corresponding definition are available in 06-Appendix file.
 
 ### Bibliography
 - Dickey, D. A., & Fuller, W. A. (1979). Distribution of the Estimators for Autoregressive Time Series with a Unit Root. _Journal of the American Statistical Association_, 74(366a), 427-431.
