@@ -12,15 +12,17 @@ Furthermore, there are several benefits which can be generated from testing URP,
 
 ### Model Representation
 Augmented Dickey-Fuller (hereafter ADF) was coined by David A. Dickey and Wayne A. Fuller back in 1979 and it continues to be implemented by applied researchers in the fields of Economic and Finance until present day. In 1984, Said and Dickey (1984) argued that methods for detecting unit roots in autoregressive and autoregressive integrated moving average time series have been proposed. They developed a test for unit roots based on autoregression approximation approach. There are two types of ADF Unit Root test models employed within this repository, namely model with intercept only and model with both intercept and trend. The mathematical representation of those models are written as follows.  
+
 1. Model with intercept only
 ```math
-\Delta Z_t = \alpha_0 + \theta_0 Z_{t-1} + \sum_{i = 1}^{p}\theta_i \Delta Z_{t-k} + \varepsilon_t
+\Delta Z_t = \alpha_0 + \theta_0 Z_{t-1} + \sum_{i = 1}^{p}\theta_i \Delta Z_{t-p} + \varepsilon_t
 ```  
 
 2. Model with both intercept and trend
 ```math
-\Delta Z_t = \alpha_0 + \theta_0 Z_{t-1} + \alpha_1 t + \sum_{i = 1}^{p}\theta_i \Delta Z_{t-k} + \varepsilon_t
+\Delta Z_t = \alpha_0 + \theta_0 Z_{t-1} + \alpha_1 t + \sum_{i = 1}^{p}\theta_i \Delta Z_{t-p} + \varepsilon_t
 ```
+where $\DeltaZ_t$ represents variables in differenced form, $\alpha_0$ is model's constant term, $\theta_0Z{t-1}$ implies one-lagged variables in level form and its coefficient, $t$ presents trend term of model, $p$ denotes optimal lag length, selected by either AIC or BIC approach, and $\DeltaZ_{t-p}$ implies number of lagged 1st difference of variables based on p optimal lag length.
 
 ### Data
 In this repository, I employ several Indonesian economic and financial variables, containing more than 30 variables and are divided into 5 important categories, namely Banking, Financial Markets, Macroeconomic Environment, Monetary, and Payment Systems. Time-series data with monthly frequency are used to test URP of all variables, covering January 2009 up to June 2026 (due to the availability of data, Monetary variables started in January 2010). Further details regarding variables employed and their corresponding definition are available in 06-Appendix file.
