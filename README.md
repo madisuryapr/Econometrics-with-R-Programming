@@ -19,5 +19,5 @@ This repository covers following econometric estimations:
 - Panel Data Regression Model (encompasses Common, Fixed, and Random Effect Models)
 - Dynamic Panel Data Model (including Difference and System Generalized Methods of Moments (GMM))
 
-Note:  
+## Disclaimer  
 All estimations within this repository are intended for portfolio only, hence cannot be used for formal research purpose. Please refer to the cited bibliography for further information regarding all incorporated models.
