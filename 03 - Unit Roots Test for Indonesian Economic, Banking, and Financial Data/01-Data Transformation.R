@@ -211,7 +211,7 @@ cleansed_payment_systems <- payment_systems %>%
 
 ## Save Cleansed datasets
 write_xlsx(cleansed_banking, path = "Clean Data/cleansed_banking.xlsx")
-write_xlsx(cleansed_financial_markets, path = "Clean DAta/cleansed_financial markets.xlsx")
+write_xlsx(cleansed_financial_markets, path = "Clean Data/cleansed_financial markets.xlsx")
 write_xlsx(cleansed_macroeconomic_env, path = "Clean Data/cleansed_macroeconomic.xlsx")
 write_xlsx(cleansed_monetary, path = "Clean Data/cleansed_monetary.xlsx")
 write_xlsx(cleansed_payment_systems, path = "Clean Data/cleansed_payment systems.xlsx")
