@@ -1,5 +1,6 @@
 ## Linear Regression Model with R Programming
-
+> **Disclaimer:**
+> All estimation results and coding within this repository are not intended to be used as formal reference for research. This repository is created only for demonstration purpose of Linear regression estimation, utilizing R programming language. I recommend readers referring to bibliography for further details regarding the models used as an example.
 
 ### Overview
 This folder demonstrate how to estimate linear regression model with R programming language. It analyzes the impact of independent variables on target (dependent)
