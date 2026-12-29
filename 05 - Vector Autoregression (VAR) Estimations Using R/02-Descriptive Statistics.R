@@ -146,3 +146,8 @@ descriptive_stats <- create_descriptive_table(
 ## Viw Descriptive Statistics table
 descriptive_stats
 
+## Save table into .html format 
+gtsave(
+  data = descriptive_stats,
+  filename = "08-Output Result/Descriptive Statistics Table.html"
+)
